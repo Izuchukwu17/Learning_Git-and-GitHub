@@ -1,0 +1,4 @@
+# ignore all .txt files
+# https://github.com/github/gitignore
+
+*.txt
